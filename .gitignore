@@ -1,0 +1,11 @@
+# Configuration files with secrets
+config.py
+configuration.py
+
+# Data files
+*.txt
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
